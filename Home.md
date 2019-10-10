@@ -1,2 +1,0 @@
-Informe 2
-
