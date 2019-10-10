@@ -25,7 +25,18 @@ La palabra LED son las siglas para la expresión inglesa _light-emitting diode_,
 **¿Cómo funciona?**
 Esta válvula de dos electrodos permite el paso de la corriente solamente en un sentido; cuando se le aplica tensión a alguna de sus dos terminales, la recombinación de sus electrones provoca la liberación de energía en forma de protones.
 
-Este led se instalará en una tarjeta de prototipo, la cual llevará también una resistencia. Esta tarjeta se conectará al arduino mediante cables que irán a los terminales GND y 13. Esta instalación se aprecia en el siguiente esquema:
+Este led se instalará en una tarjeta de prototipo, la cual llevará también una resistencia. Esta tarjeta se conectará al arduino mediante cables que irán a los terminales GND y 13. Esta instalación se hará de la forma que se aprecia en el siguiente esquema:
+
+![](https://github.com/EstebanARO/Esteban/blob/master/arduino.jpg)
+
+Una vez hecho esto, la placa se conectará a un computador mediante el puerto USB y se abrirá el programa Arduino. En esta plataforma es donde se introducirá el código de programación para la coordinación del encendido y apagado de la luz led. Este código consistirá en el parpadeo de la luz, y al pasar cada ciclo, los parpadeos tomarán más tiempo, es decir, el led pasará cada vez más tiempo apagado y más tiempo encendido hasta que finalice el ciclo "for". El código que contiene este programa es el siguiente:
+
+https://github.com/EstebanARO/Esteban/blob/master/codigo.jpg
+
+## Conclusiones
+Este código de programación es una base para comenzar a utilizar arduino; a partir de esta secuencia de pasos se puede programar un conjunto de luces con órdenes específicas, como sucede con los semáforos, y así programar redes enteras.
+
+De esta manera, se cumplen los objetivos de la experiencia y se aprehende la base para comenzar a utilizar las placas arduino.
 
 
 
