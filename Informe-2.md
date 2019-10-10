@@ -31,7 +31,7 @@ Este led se instalará en una tarjeta de prototipo, la cual llevará también un
 
 Una vez hecho esto, la placa se conectará a un computador mediante el puerto USB y se abrirá el programa Arduino. En esta plataforma es donde se introducirá el código de programación para la coordinación del encendido y apagado de la luz led. Este código consistirá en el parpadeo de la luz, y al pasar cada ciclo, los parpadeos tomarán más tiempo, es decir, el led pasará cada vez más tiempo apagado y más tiempo encendido hasta que finalice el ciclo "for". El código que contiene este programa es el siguiente:
 
-https://github.com/EstebanARO/Esteban/blob/master/codigo.jpg
+![](https://github.com/EstebanARO/Esteban/blob/master/codigo.jpg)
 
 ## Conclusiones
 Este código de programación es una base para comenzar a utilizar arduino; a partir de esta secuencia de pasos se puede programar un conjunto de luces con órdenes específicas, como sucede con los semáforos, y así programar redes enteras.
